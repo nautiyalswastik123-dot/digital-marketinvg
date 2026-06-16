@@ -1,0 +1,259 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Brew Of Heaven | Retro Cafe, Library & Game Lounge</title>
+    <meta
+      name="description"
+      content="Brew Of Heaven is a retro cafe with specialty coffee, a quiet library, game room, stage nights, and patio seating."
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Limelight&family=Nunito:wght@400;600;700;900&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <header class="site-header">
+      <a class="brand" href="#top" aria-label="Brew Of Heaven home">
+        <span class="brand-mark">BH</span>
+        <span>Brew Of Heaven</span>
+      </a>
+      <nav class="nav" aria-label="Primary navigation">
+        <a href="#menu">Menu</a>
+        <a href="#features">Features</a>
+        <a href="#map">Map</a>
+        <a href="#booking">Book</a>
+      </nav>
+    </header>
+
+    <main id="top">
+      <section class="hero" aria-labelledby="hero-title">
+        <img
+          src="assets/brew-hero.png"
+          alt="Retro 3D interior of Brew Of Heaven with espresso bar, booths, bookshelves, and game tables"
+        />
+        <div class="hero-shade"></div>
+        <div class="hero-content">
+          <p class="eyebrow">Retro coffee house • Library • Game lounge</p>
+          <h1 id="hero-title">Brew Of Heaven</h1>
+          <p class="hero-copy">
+            A polished vintage cafe built for slow coffee, quiet pages, friendly games, and warm evening music.
+          </p>
+          <div class="hero-actions">
+            <a class="button primary" href="#booking">Reserve a table</a>
+            <a class="button ghost" href="#map">View cafe map</a>
+          </div>
+        </div>
+        <aside class="hours-card" aria-label="Cafe hours">
+          <span>Open today</span>
+          <strong>8:00 AM - 11:00 PM</strong>
+        </aside>
+      </section>
+
+      <section class="intro band" aria-label="Cafe highlights">
+        <div class="stat">
+          <span>42</span>
+          <p>reading seats</p>
+        </div>
+        <div class="stat">
+          <span>18</span>
+          <p>table games</p>
+        </div>
+        <div class="stat">
+          <span>12</span>
+          <p>signature brews</p>
+        </div>
+        <div class="stat">
+          <span>4</span>
+          <p>weekly stage nights</p>
+        </div>
+      </section>
+
+      <section id="menu" class="section menu-section">
+        <div class="section-heading">
+          <p class="eyebrow">House favorites</p>
+          <h2>Menu With A Vintage Soul</h2>
+          <p>
+            Rich espresso, bakery plates, and evening bites designed for study sessions, game nights, and relaxed dates.
+          </p>
+        </div>
+        <div class="menu-grid">
+          <article class="menu-card">
+            <span class="price">$4.80</span>
+            <h3>Heavenly Mocha</h3>
+            <p>Dark cocoa, velvet espresso, steamed milk, and a toasted cream finish.</p>
+          </article>
+          <article class="menu-card">
+            <span class="price">$5.40</span>
+            <h3>Golden Halo Latte</h3>
+            <p>Caramel, vanilla bean, brass-roasted espresso, and a cloud-soft foam cap.</p>
+          </article>
+          <article class="menu-card">
+            <span class="price">$6.20</span>
+            <h3>Library Cold Brew</h3>
+            <p>Slow-steeped coffee served over ice with orange peel and brown sugar cream.</p>
+          </article>
+          <article class="menu-card">
+            <span class="price">$7.80</span>
+            <h3>Game Night Platter</h3>
+            <p>Mini toasties, spiced fries, dips, and cookies for a four-player table.</p>
+          </article>
+        </div>
+      </section>
+
+      <section id="features" class="section feature-section">
+        <div class="feature-media">
+          <img
+            src="assets/brew-amenities.png"
+            alt="3D isometric view of Brew Of Heaven library lounge and game room"
+          />
+        </div>
+        <div class="feature-copy">
+          <p class="eyebrow">More than coffee</p>
+          <h2>Library Calm Meets Game Room Energy</h2>
+          <p>
+            Brew Of Heaven is arranged as a full-day cafe experience: quiet shelves for readers, a lively room for chess,
+            boards and arcade classics, plus soft lounge corners for coffee dates and remote work.
+          </p>
+          <div class="feature-list">
+            <article>
+              <h3>Library Lounge</h3>
+              <p>Curated books, warm lamps, silent tables, and bottomless filter coffee options.</p>
+            </article>
+            <article>
+              <h3>Game Room</h3>
+              <p>Chess, carrom, board games, retro arcade, weekend tournaments, and team tables.</p>
+            </article>
+            <article>
+              <h3>Stage Evenings</h3>
+              <p>Open mic, acoustic sets, poetry nights, and small community events.</p>
+            </article>
+            <article>
+              <h3>Patio Corner</h3>
+              <p>Fresh-air tables for brunch, sunset coffee, and small celebrations.</p>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section id="map" class="section map-section">
+        <div class="section-heading">
+          <p class="eyebrow">Cafe mapping</p>
+          <h2>Find Your Perfect Spot</h2>
+          <p>Choose a zone to see what it is best for before you visit.</p>
+        </div>
+        <div class="map-layout">
+          <div class="map-frame">
+            <img
+              src="assets/brew-map.png"
+              alt="3D floor map of Brew Of Heaven showing entrance, espresso bar, library, game room, stage, restroom, and patio"
+            />
+            <span class="map-pin active" data-zone="espresso" style="--x: 18%; --y: 54%">1</span>
+            <span class="map-pin" data-zone="library" style="--x: 24%; --y: 20%">2</span>
+            <span class="map-pin" data-zone="game" style="--x: 53%; --y: 20%">3</span>
+            <span class="map-pin" data-zone="stage" style="--x: 80%; --y: 50%">4</span>
+            <span class="map-pin" data-zone="patio" style="--x: 86%; --y: 76%">5</span>
+          </div>
+          <div class="zone-panel" aria-live="polite">
+            <div class="zone-tabs" role="tablist" aria-label="Cafe zones">
+              <button class="zone-button active" type="button" data-zone="espresso">Espresso Bar</button>
+              <button class="zone-button" type="button" data-zone="library">Library</button>
+              <button class="zone-button" type="button" data-zone="game">Game Room</button>
+              <button class="zone-button" type="button" data-zone="stage">Stage</button>
+              <button class="zone-button" type="button" data-zone="patio">Patio</button>
+            </div>
+            <h3 id="zone-title">Espresso Bar</h3>
+            <p id="zone-copy">
+              The main counter for signature drinks, pastries, and quick conversations with the baristas.
+            </p>
+            <dl class="zone-details">
+              <div>
+                <dt>Best for</dt>
+                <dd id="zone-best">coffee tastings and quick orders</dd>
+              </div>
+              <div>
+                <dt>Noise level</dt>
+                <dd id="zone-noise">medium</dd>
+              </div>
+            </dl>
+          </div>
+        </div>
+      </section>
+
+      <section class="section events-section">
+        <div class="section-heading">
+          <p class="eyebrow">Weekly rhythm</p>
+          <h2>Events & Add-Ons</h2>
+        </div>
+        <div class="event-row">
+          <article>
+            <span>Mon</span>
+            <h3>Silent Reading Club</h3>
+            <p>Library tables, soft jazz, and half-price refills.</p>
+          </article>
+          <article>
+            <span>Wed</span>
+            <h3>Board Game League</h3>
+            <p>Casual brackets, team tables, and snack combos.</p>
+          </article>
+          <article>
+            <span>Fri</span>
+            <h3>Retro Stage Night</h3>
+            <p>Acoustic music, poetry, and candlelit desserts.</p>
+          </article>
+        </div>
+      </section>
+
+      <section id="booking" class="section booking-section">
+        <div>
+          <p class="eyebrow">Reserve</p>
+          <h2>Book Your Cafe Time</h2>
+          <p>
+            Select a spot for coffee, study, gaming, or a small gathering. The form confirms instantly on this page.
+          </p>
+        </div>
+        <form class="booking-form" id="booking-form">
+          <label>
+            Name
+            <input type="text" name="name" placeholder="Your name" required />
+          </label>
+          <label>
+            Visit type
+            <select name="visit" required>
+              <option value="">Choose one</option>
+              <option>Dining table</option>
+              <option>Library seat</option>
+              <option>Game room table</option>
+              <option>Patio booking</option>
+              <option>Stage event</option>
+            </select>
+          </label>
+          <label>
+            Guests
+            <input type="number" name="guests" min="1" max="12" value="2" required />
+          </label>
+          <label>
+            Date
+            <input type="date" name="date" required />
+          </label>
+          <button class="button primary" type="submit">Check availability</button>
+          <p class="form-status" id="form-status"></p>
+        </form>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div>
+        <strong>Brew Of Heaven</strong>
+        <p>Vintage coffee, books, games, music, and warm tables.</p>
+      </div>
+      <a href="#top">Back to top</a>
+    </footer>
+
+    <script src="script.js"></script>
+  </body>
+</html>
